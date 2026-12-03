@@ -7,7 +7,7 @@
   --sky:#BDE3F7;
   --sky-d:#7FC2E8;
   --pink:#FFC1D6;
-  --pink-d:#F29BBA;
+  --pink-d: pink;
   --butter:#FFE9A8;
   --ink:#4B3428;
   --head:'Varela Round','Huninn','Noto Sans TC',sans-serif;
@@ -44,9 +44,9 @@ nav ul li a:is(:hover,:focus-visible){transform:translateY(-2px) rotate(-2deg)}
 nav ul li:nth-child(1) a:is(:hover,:focus-visible){background:var(--pink)}
 nav ul li:nth-child(2) a:is(:hover,:focus-visible){background:var(--sky)}
 nav ul li:nth-child(3) a:is(:hover,:focus-visible){background:var(--butter)}
-nav ul li:nth-child(4) a:is(:hover,:focus-visible){background:#fff}
-nav ul li:nth-child(5) a:is(:hover,:focus-visible){background:var(--sage-soft)}
-nav ul li a[aria-current="page"]{background:rgba(255,255,255,.75)}
+nav ul li:nth-child(4) a:is(:hover,:focus-visible){background:#ffa9a9}
+nav ul li:nth-child(5) a:is(:hover,:focus-visible){background:#dfb0ff}
+nav ul li a[aria-current="page"]{background:var(--cream)}
 .menu-toggle{display:none;background:none;border:0;padding:10px;cursor:pointer}
 .menu-toggle span{display:block;width:26px;height:3px;border-radius:2px;background:var(--ink);margin:5px 0;transition:transform .25s,opacity .25s}
 nav.open .menu-toggle span:nth-child(1){transform:translateY(8px) rotate(45deg)}
@@ -68,15 +68,17 @@ header img{flex:0 0 100%;width:100%;max-width:none;height:clamp(240px,45vw,700px
 .intro>img{flex:0 1 380px;width:380px;height:auto;background:var(--sky);border:8px solid #fff;border-radius:58% 42% 52% 48% / 46% 54% 46% 54%;transform:rotate(-2deg)}
 .intro-content{flex:1 1 320px}
 .button1{margin-top:20px}
-.button1 a,.btn{display:inline-block;padding:11px 32px;border:0;border-radius:999px;background:var(--pink);color:var(--ink);font-family:var(--head);font-weight:400;text-decoration:none;box-shadow:0 4px 0 var(--pink-d);transition:transform .15s,box-shadow .15s,background .2s}
-.button1 a:hover{background:var(--sky);transform:translateY(4px);box-shadow:0 0 0 var(--sky-d)}
+.button1 a,.btn{display:inline-block;padding:11px 32px;border:0;border-radius:999px;background:var(--sky);color:var(--ink);font-family:var(--head);font-weight:400;text-decoration:none;transition:transform .15s,box-shadow .15s,background .2s}
+.btn{background:#FDF0D8}
+.button1 a:hover{background:#c5efff;transform:translateY(4px);box-shadow:0 0 0 var(--sky-d)}
 .btn:is(:hover,:focus-visible){background:var(--butter);transform:translateY(4px);box-shadow:0 0 0 #F2CF63}
 
 /* ---------- Our work ---------- */
 .description{position:relative;isolation:isolate;width:min(1100px,calc(100% - 32px));margin:0 auto 90px;text-align:center}
 .description h2{text-decoration:underline wavy var(--pink-d) 3px;text-underline-offset:10px}
 .description-info{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:36px;padding:28px 12px}
-div.polaroid{position:relative;width:auto;background:#fff;padding:14px 14px 6px;border-radius:14px;box-shadow:0 10px 22px -12px rgba(75,52,40,.35);transition:transform .25s}
+div.polaroid{position:relative;width:auto;min-width:300px;background:#fff;padding:14px 14px 6px;border-radius:14px;box-shadow:0 10px 22px -12px rgba(75,52,40,.35);transition:transform .25s}
+
 .polaroid img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px;background:var(--sage-soft)}
 .polaroid::before{content:"";position:absolute;top:-12px;left:50%;width:90px;height:26px;border-radius:3px;opacity:.9;transform:translateX(-50%) rotate(-3deg)}
 .polaroid:nth-child(3n+1){transform:rotate(-2deg)}.polaroid:nth-child(3n+1)::before{background:var(--pink)}
@@ -140,7 +142,8 @@ footer iframe,.mapph{flex:1 1 340px;width:100%;max-width:560px;height:320px;bord
 .step h2{font-size:22px;margin-bottom:8px}
 .step p{font-size:15px;line-height:1.8;margin:0}
 .end{width:min(100%,380px);display:flex;justify-content:center}
-.end img{width:100%;max-width:600px;height:auto;animation:bob 6s ease-in-out infinite}
+.end img{width:100%;max-width:200px;height:auto;animation:bob 6s ease-in-out infinite}
+#carrot{width:100px;height: 70px;margin-top: 200px;}
 @media (max-width:480px){
   .step{width:88%;padding:38px 28px 36px}
   .end{width:88%}
