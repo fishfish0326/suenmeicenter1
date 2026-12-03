@@ -11,13 +11,10 @@
       '<symbol id="d-ring" viewBox="0 0 40 40"><circle cx="20" cy="20" r="13" fill="none" stroke="currentColor" stroke-width="4"/></symbol>' +
       '<symbol id="d-dots" viewBox="0 0 40 40"><g fill="currentColor"><circle cx="8" cy="10" r="3.5"/><circle cx="24" cy="8" r="3.5"/><circle cx="16" cy="24" r="3.5"/><circle cx="32" cy="26" r="3.5"/></g></symbol>' +
       '<symbol id="d-sun" viewBox="0 0 40 40"><circle cx="20" cy="20" r="7" fill="currentColor"/><path d="M20 4v5M20 31v5M4 20h5M31 20h5M8.7 8.7l3.5 3.5M27.8 27.8l3.5 3.5M31.3 8.7l-3.5 3.5M12.2 27.8l-3.5 3.5" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></symbol>' +
-      '<symbol id="d-cloud" viewBox="0 0 40 40"><path d="M10 30a7 7 0 0 1 0-14a9 9 0 0 1 17-2a7.5 7.5 0 0 1 3 16z" fill="currentColor"/></symbol>' +
       '<symbol id="d-plus" viewBox="0 0 40 40"><path d="M20 6v28M6 20h28" stroke="currentColor" stroke-width="5" stroke-linecap="round"/></symbol>' +
-      '<symbol id="d-bunny" viewBox="0 0 40 40"><g fill="currentColor"><ellipse cx="14" cy="10" rx="4.5" ry="10"/><ellipse cx="26" cy="10" rx="4.5" ry="10"/><circle cx="20" cy="27" r="11"/></g><circle cx="16" cy="26" r="1.9" fill="#FFF6E6"/><circle cx="24" cy="26" r="1.9" fill="#FFF6E6"/></symbol>' +
-      '<symbol id="d-bear" viewBox="0 0 40 40"><g fill="currentColor"><circle cx="11" cy="11" r="5.5"/><circle cx="29" cy="11" r="5.5"/><circle cx="20" cy="23" r="12"/></g><ellipse cx="20" cy="28" rx="5" ry="3.6" fill="#FFF6E6"/><circle cx="15" cy="21" r="1.9" fill="#FFF6E6"/><circle cx="25" cy="21" r="1.9" fill="#FFF6E6"/></symbol>' +
+      '<symbol id="d-bunny" viewBox="0 0 494.091 494.091"><path d="M432.05,256.783c0-27.414-28.188-50.23-65.576-55.36l0.868-192.044c0.015-3.998-2.507-7.564-6.28-8.867 c-3.772-1.306-7.982-0.062-10.422,3.093c-20.269,26.098-34.982,93.295-35.253,149.042c-0.018,2.247,0.066,4.439,0.08,6.674 l-49.66-143.484c-1.315-3.777-4.883-6.305-8.865-6.28c-3.998,0.015-7.548,2.576-8.817,6.367 c-10.473,31.357-2.104,99.632,16.124,152.333c6.49,18.743,13.83,36.216,21.586,52.076c-14.485,13.87-26.291,35.945-33.711,62.982 c-9.974-2.239-20.316-3.549-30.997-3.549c-71.132,0-129.304,52.636-134.458,119.37c-3.082-0.619-6.007-1.125-8.527-1.454 c-2.857-0.362-5.832,0.409-8.301,2.135c-2.508,1.71-4.274,4.265-4.917,7.05c-3.149,13.83-6.408,39.045,5.975,56.814 c13.813,19.836,33.374,31.184,49.015,30.204c0.066,0.065,0.114,0.145,0.178,0.206h202.104v-0.007h80.865 c7.63,0,13.829-6.19,13.829-13.834c0-21.46-13.699-39.558-32.777-46.471c9.198-23.818,14.677-52.969,14.677-84.576 c0-15.78-1.397-30.93-3.887-45.143C417.226,293.98,432.05,276.601,432.05,256.783z" fill="currentColor"/><circle cx="402" cy="247" r="10" fill="#FFF6E6"/></symbol>' +
       '<symbol id="d-bird" viewBox="0 0 40 40"><g fill="currentColor"><ellipse cx="18" cy="24" rx="12" ry="9"/><circle cx="29" cy="15" r="6.5"/><path d="M34 13l6 3-6 3z"/><path d="M8 22L1 17l2 9z"/></g><circle cx="30" cy="14" r="1.6" fill="#FFF6E6"/><path d="M12 25Q18 31 24 25" fill="none" stroke="#FFF6E6" stroke-width="2" stroke-linecap="round"/></symbol>' +
       '<symbol id="d-fish" viewBox="0 0 40 40"><path d="M3 20Q14 5 28 20Q14 35 3 20Z M26 20L38 10V30Z" fill="currentColor"/><circle cx="11" cy="19" r="1.9" fill="#FFF6E6"/></symbol>' +
-      '<symbol id="d-butterfly" viewBox="0 0 40 40"><g fill="currentColor"><ellipse cx="11" cy="14" rx="8" ry="10" transform="rotate(-25 11 14)"/><ellipse cx="29" cy="14" rx="8" ry="10" transform="rotate(25 29 14)"/><ellipse cx="13" cy="28" rx="6" ry="7" transform="rotate(20 13 28)"/><ellipse cx="27" cy="28" rx="6" ry="7" transform="rotate(-20 27 28)"/></g><rect x="18.3" y="9" width="3.4" height="26" rx="1.7" fill="#4B3428" opacity=".7"/></symbol>' +
       '</svg>';
   
     /* [shape, x%, y%, colour, size px, delay s, rotation deg] */
@@ -26,7 +23,6 @@
       ["bird",90,5,"#7FC2E8",42,-2,-8],
       ["flower",8,17,"#7FC2E8",44,-4,0],
       ["squiggle",86,19,"#7FB070",50,-1,0],
-      ["bear",94,31,"#D9A877",40,-3,0],
       ["star",5,36,"#7FC2E8",30,-5,-12],
       ["flower",91,47,"#F29BBA",42,-2,0],
       ["squiggle",6,66,"#F29BBA",50,-1,0],
@@ -37,16 +33,12 @@
       ["star",84,90,"#F29BBA",30,-1,0],
       ["dots",3,89,"#7FB070",40,-3,0],
       ["sun",12,6,"#F6CE5C",46,-2.5,0],
-      ["cloud",78,10,"#7FC2E8",56,-4.5,0],
       ["plus",95,12,"#F29BBA",28,-5.5,0],
       ["fish",20,22,"#7FB070",38,-3.5,-14],
       ["star",70,25,"#F6CE5C",30,-6.5,10],
       ["dots",96,40,"#7FC2E8",36,-2.2,0],
       ["sun",3,46,"#F6CE5C",40,-4.2,0],
-      ["cloud",8,58,"#F29BBA",52,-1.2,0],
       ["plus",4,72,"#7FC2E8",28,-3.2,0],
-      ["bunny",96,68,"#F29BBA",40,-6.2,0],
-      ["butterfly",92,84,"#7FC2E8",40,-2.8,14],
       ["star",14,92,"#7FC2E8",28,-4.8,0],
       ["squiggle",70,94,"#F29BBA",46,-1.8,0],
       ["ring",30,95,"#7FB070",28,-5.8,0],
@@ -74,13 +66,82 @@
       });
     }
   
-    /* 3. Marquee: fill the track from data-text (identical halves = seamless loop) */
+    /* 3. Marquee: a wavy ribbon, the words ride along the curve */
     var track = document.querySelector('.marquee-track');
-    if (track && !track.children.length) {
-      for (var i = 0; i < 20; i++) {
-        var s = document.createElement('span');
-        s.textContent = track.dataset.text;
-        track.appendChild(s);
+    var mq = document.querySelector('.marquee');
+    if (track && mq) {
+      var rm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var phrase = track.dataset.text || '';
+      var NS = 'http://www.w3.org/2000/svg';
+      var svg = null, raf = 0, onScreen = true, resizeTimer;
+  
+      var build = function () {
+        cancelAnimationFrame(raf);
+        if (svg) svg.remove();
+        var W = mq.clientWidth || window.innerWidth;
+        var small = W < 600;
+        var fs = small ? 22 : 30, amp = small ? 7 : 11, rib = fs * 2.1;
+        var H = Math.ceil(2 * amp + rib + 16), mid = H / 2, wl = Math.max(440, W / 1.7);
+  
+        svg = document.createElementNS(NS, 'svg');
+        svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H);
+        svg.setAttribute('width', W); svg.setAttribute('height', H);
+        svg.setAttribute('aria-hidden', 'true');
+  
+        var d = '';
+        for (var x = -60; x <= W + 60; x += 6) {
+          d += (x === -60 ? 'M' : 'L') + x + ' ' + (mid + amp * Math.sin(2 * Math.PI * x / wl)).toFixed(1);
+        }
+        var path = document.createElementNS(NS, 'path');
+        path.setAttribute('d', d);
+        path.setAttribute('fill', 'none');
+        path.setAttribute('class', 'mq-ribbon');
+        path.setAttribute('stroke-width', rib);
+        svg.appendChild(path);
+  
+        var len = path.getTotalLength();
+        var chars = Array.from(phrase).concat(['\u2726']);
+        var adv = fs * 1.1, phraseLen = chars.length * adv;
+        var loop = Math.ceil((len + adv) / phraseLen) * phraseLen;
+        var count = Math.round(loop / adv), nodes = [];
+        for (var k = 0; k < count; k++) {
+          var ch = chars[k % chars.length];
+          var t = document.createElementNS(NS, 'text');
+          t.setAttribute('text-anchor', 'middle');
+          t.setAttribute('dominant-baseline', 'central');
+          t.setAttribute('font-size', fs);
+          t.setAttribute('class', ch === '\u2726' ? 'mq-t mq-star' : 'mq-t');
+          t.textContent = ch;
+          svg.appendChild(t); nodes.push(t);
+        }
+        mq.appendChild(svg);
+  
+        var off = 0, last = performance.now();
+        var place = function () {
+          for (var k = 0; k < nodes.length; k++) {
+            var dd = (((k * adv + off) % loop) + loop) % loop;
+            if (dd < 2 || dd > len - 4) { nodes[k].setAttribute('visibility', 'hidden'); continue; }
+            var p = path.getPointAtLength(dd), p2 = path.getPointAtLength(dd + 3);
+            var a = Math.atan2(p2.y - p.y, p2.x - p.x) * 180 / Math.PI;
+            nodes[k].setAttribute('visibility', 'visible');
+            nodes[k].setAttribute('transform', 'translate(' + p.x.toFixed(1) + ' ' + p.y.toFixed(1) + ') rotate(' + a.toFixed(1) + ')');
+          }
+        };
+        var frame = function (now) {
+          var dt = Math.min(0.05, (now - last) / 1000); last = now;
+          if (onScreen) { off -= 55 * dt; place(); }
+          raf = requestAnimationFrame(frame);
+        };
+        place();
+        if (!rm) raf = requestAnimationFrame(frame);
+      };
+  
+      track.style.display = 'none';          /* the old straight version stays as a no-JS fallback */
+      mq.classList.add('curved');
+      build();
+      window.addEventListener('resize', function () { clearTimeout(resizeTimer); resizeTimer = setTimeout(build, 200); });
+      if ('IntersectionObserver' in window) {
+        new IntersectionObserver(function (en) { onScreen = en[0].isIntersecting; }).observe(mq);
       }
     }
   
