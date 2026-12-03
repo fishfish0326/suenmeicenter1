@@ -56,7 +56,7 @@ nav.open .menu-toggle span:nth-child(3){transform:translateY(-8px) rotate(-45deg
 /* ---------- Header: one photo per page, auto-swiping ---------- */
 header{width:100%;margin:0 0 70px;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
 header::-webkit-scrollbar{display:none}
-header img{flex:0 0 100%;width:100%;max-width:none;height:clamp(240px,45vw,560px);object-fit:cover;background:var(--sky);scroll-snap-align:center}
+header img{flex:0 0 100%;width:100%;max-width:none;height:clamp(240px,45vw,700px);object-fit:cover;background:var(--sky);scroll-snap-align:center}
 
 /* ---------- Intro: scalloped frame (your technique) ---------- */
 .intro{--s:28px;--g:10px;position:relative;isolation:isolate;width:min(1100px,calc(100% - 32px));margin:0 auto 90px;padding:calc(var(--s) + var(--g) + clamp(24px,4vw,48px));display:flex;flex-wrap:wrap;gap:40px;align-items:center;justify-content:center}
